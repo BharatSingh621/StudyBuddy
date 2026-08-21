@@ -1,0 +1,6 @@
+{
+  "name": "StudyBuddy",
+  "description": "A school-based peer learning network and AI matching platform connecting students for study sessions, collaborative live rooms, resource sharing, and Brain Bucks rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
